@@ -1,0 +1,16 @@
+.container-navegador{
+    width: 90%;
+    margin: 0 auto;
+}
+.navegador{
+    width: 50%;
+    padding: 2vh;
+    color: #21CC27;
+    font-family: "Space Mono", monospace;
+    font-weight: 600;
+    font-style: normal;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}

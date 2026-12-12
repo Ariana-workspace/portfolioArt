@@ -1,0 +1,44 @@
+.cuadrado-1ero{
+    background-color: #21CC27;
+    width: 18%;
+    padding: .5vh 1vh;
+}
+h1{
+    font-size: 15rem;
+    font-family: "Anton", sans-serif;
+    margin: 0;
+    height:17rem;
+}
+.container-presentacion{
+    justify-content: space-between;
+    margin: 0 auto;
+    width: 90%;
+    border-top: 1px solid #21CC27;
+    height: 80vh;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 5vh 0vh;
+    border-bottom: 1px solid #21CC27;
+}
+.texto{
+    width: 58%;
+    padding: 5vh 0vh;
+}
+.titulo{
+    width: 60%;
+    padding-bottom: 5vh;
+}
+.text-green{
+    color: #21CC27;
+}
+.text-white{
+    color: #ffffff;
+}
+.subtitulo{
+    font-family: "Space Mono", monospace;
+    font-size: 2rem;
+}
+.container-imagen{
+    display: flex;
+    flex-wrap: wrap;
+}

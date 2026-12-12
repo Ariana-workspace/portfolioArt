@@ -1,0 +1,36 @@
+.indices{
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+.indices p{
+    margin-left: 4vh;
+    font-family: "Space Mono", monospace;
+    font-size: 1.4rem;
+}
+.indices-nums{
+    width: 15%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 2vh;
+    justify-content: space-between;
+}
+.in{
+    padding: 1vh 2vh;
+    border: none;
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+.bg-green{
+    background-color: #21CC27;
+}
+.bg-purple{
+    background-color: #6A37B8;
+}
+.bg-white{
+    background-color: #ffffff;
+}

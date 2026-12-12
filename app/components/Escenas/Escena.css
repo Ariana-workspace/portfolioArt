@@ -1,0 +1,34 @@
+.container-arte{
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 auto;
+}
+.nav-arte{
+    width: 100%;
+    padding:0vh 2vh;
+    color: #21CC27;
+    font-size: 1.2rem;
+    font-family: "Space Mono", monospace;
+    font-weight: 600;
+    font-style: normal;
+    display: flex;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+.nombre{
+    display: flex;
+    flex-wrap: wrap;
+    width: 90%;
+}
+.w-title{
+    font-size:10rem; 
+}
+.imagenes{
+    width: 100%;
+    height: 60vh;
+    background-color:#21cc2739;
+    border:1px solid #21CC27
+}
